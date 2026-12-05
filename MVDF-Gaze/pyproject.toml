@@ -1,0 +1,44 @@
+[project]
+name = "mvdf-gaze"
+version = "0.1.0"
+description = "Reference implementation of MVDF-Gaze: Multi-View Feature Disentanglement and Fusion Network for gaze estimation"
+authors = [
+    {name = "Ahmed Abderlrahman"},
+    {name = "Thorsten Hempel"}
+]
+license = {file = "LICENSE"}
+readme = "README.md"
+requires-python = ">=3.8"
+
+keywords = ["gaze", "estimation", "eye-tracking", "feature-disentanglement", "multi-view", "deep-learning", "pytorch"]
+
+classifiers = [
+    "Programming Language :: Python :: 3"
+]
+
+dependencies = [
+    'matplotlib>=3.3.4',
+    'numpy>=1.19.5',
+    'opencv-python>=4.5.5',
+    'pandas>=1.1.5',
+    'Pillow>=8.4.0',
+    'scipy>=1.5.4',
+    'torch>=1.10.1',
+    'torchvision>=0.11.2',
+    'face_detection@git+https://github.com/elliottzheng/face-detection'
+]
+
+[project.urls]
+homepage = "https://anonymous.4open.science/r/MVDF-Gaze-3842/"
+repository = "https://anonymous.4open.science/r/MVDF-Gaze-3842/"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# https://setuptools.pypa.io/en/stable/userguide/datafiles.html
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
